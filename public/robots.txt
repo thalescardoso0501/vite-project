@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.apartamentoscury-sp.com.br/sitemap.xml
